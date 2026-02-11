@@ -1,0 +1,561 @@
+[
+  {
+    "id": 100,
+    "category": {
+      "id": 101,
+      "name": "dog"
+    },
+    "name": "Luna",
+    "photoUrls": [
+      "https://loremflickr.com/400/400?lock=2557291284045546",
+      "https://loremflickr.com/400/400?lock=1603075073377479"
+    ],
+    "tags": [
+      {
+        "id": 15,
+        "name": "Dalmatian"
+      }
+    ],
+    "status": "available"
+  },
+  {
+    "id": 15,
+    "category": {
+      "id": 21,
+      "name": "Marcella Weissnat"
+    },
+    "name": "doggie",
+    "photoUrls": [
+      "https://loremflickr.com/400/400?lock=3918785348234384",
+      "https://loremflickr.com/400/400?lock=6202587563304484"
+    ],
+    "tags": [
+      {
+        "id": 47,
+        "name": "Celia Breitenberg"
+      }
+    ],
+    "status": "available"
+  },
+  {
+    "id": 200,
+    "name": "PersistedPet",
+    "status": "available"
+  },
+  {
+    "id": 83,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [
+      "https://loremflickr.com/400/400?lock=5113434361460619",
+      "https://loremflickr.com/400/400?lock=2628258536296497",
+      "https://loremflickr.com/400/400?lock=8705164908685543"
+    ],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Richard Hirthe-Langosh"
+      },
+      {
+        "id": 10,
+        "name": "Ernestine Pollich"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 83,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [
+      "https://loremflickr.com/400/400?lock=5113434361460619",
+      "https://loremflickr.com/400/400?lock=2628258536296497",
+      "https://loremflickr.com/400/400?lock=8705164908685543"
+    ],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  },
+  {
+    "id": 564,
+    "category": {
+      "id": 19,
+      "name": "Jill Ryan V"
+    },
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      },
+      {
+        "id": 25,
+        "name": "Troy Harber"
+      }
+    ],
+    "status": "sold"
+  }
+]
